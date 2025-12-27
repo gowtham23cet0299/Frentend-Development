@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Frontend Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">PORTFOLIO</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span>John Doe</span></h1>
+            <p>Frontend Developer specializing in clean UI.</p>
+            <button class="btn-hover">Hire Me</button>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>My Projects</h2>
+        <div class="grid">
+            <img src="project1.avif" alt="Project 1" loading="lazy" class="project-img">
+            <img src="project1.avif" alt="Project 2" loading="lazy" class="project-img">
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" aria-label="Name">
+            <input type="email" id="email" placeholder="Your Email" aria-label="Email">
+            <button type="submit" class="btn-hover">Send Message</button>
+            <p id="error-msg" style="color: red; display: none;">Please fill all fields correctly!</p>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

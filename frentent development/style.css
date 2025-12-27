@@ -1,0 +1,36 @@
+/* Clean Code Structure */
+* {
+    margin: 0; padding: 0; box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body { background-color: #0f172a; color: white; line-height: 1.6; }
+
+/* Navigation */
+.navbar {
+    display: flex; justify-content: space-between;
+    padding: 20px 5%; background: #1e293b; position: sticky; top: 0; z-index: 1000;
+}
+
+.nav-links { display: flex; list-style: none; }
+.nav-links li a { color: white; text-decoration: none; margin-left: 20px; }
+
+/* Button Hover Effects */
+.btn-hover {
+    padding: 10px 25px; background: #3b82f6; border: none;
+    color: white; cursor: pointer; transition: 0.3s; border-radius: 5px;
+}
+.btn-hover:hover { background: #2563eb; transform: scale(1.05); }
+
+/* Responsive CSS (Mobile & Tablet Testing) */
+@media (max-width: 768px) {
+    .nav-links { display: none; } /* Hamburger menu logic in JS */
+    .hero h1 { font-size: 2rem; }
+    .grid { grid-template-columns: 1fr; }
+}
+
+.grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; padding: 5%;
+}
+
+.project-img { width: 100%; border-radius: 10px; }
